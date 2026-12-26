@@ -134,7 +134,7 @@ async def main(
     if not github_token:
         app.error_console.print(
             cyclopts.CycloptsPanel(
-                "You need to specify GitHub token either using --token "
+                "You need to specify GitHub token either using --github-token "
                 + "parameter or the $GITHUB_TOKEN environment variable"
             )
         )
