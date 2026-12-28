@@ -63,7 +63,7 @@ Each commit/branch/PR is applied in order and builds upon the previous result.
   anything else.
 - `--pr-commits-limit`: If you specify PR to cherry-pick, this is the maximum
   amount of commits that the pull request can have.
-- `--token`/`-t`: GitHub token. If not specified, falls back to the
+- `--github-token`/`-t`: GitHub token. If not specified, falls back to the
   `$GITHUB_TOKEN` environment variable.
 
 ### Supported formats:

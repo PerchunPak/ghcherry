@@ -27,7 +27,8 @@ def validate_target(_type: type[Reference], target: Reference) -> None:
 def validate_first_hard_reset_to(
     _type: type[Reference], target: Reference
 ) -> None:
-    target.assert_is("commit", meta="--first-hard-reset-to")
+    if target is not None:
+        target.assert_is("commit", meta="--first-hard-reset-to")
 
 
 @app.meta.default
@@ -133,7 +134,7 @@ async def main(
     if not github_token:
         app.error_console.print(
             cyclopts.CycloptsPanel(
-                "You need to specify GitHub token either using --token "
+                "You need to specify GitHub token either using --github-token "
                 + "parameter or the $GITHUB_TOKEN environment variable"
             )
         )
